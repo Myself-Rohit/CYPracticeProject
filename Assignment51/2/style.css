@@ -1,0 +1,35 @@
+.bg-green {
+  background: green;
+}
+.border-thick {
+  border: 10px solid black;
+}
+.border-dotted {
+  border: 2px dotted black;
+}
+.px-7 {
+  padding-left: 7px;
+  padding-right: 7px;
+}
+.py-5 {
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+.bold {
+  font-weight: 600;
+}
+.border-10 {
+  border: 10px solid black;
+}
+.h-70 {
+  height: 70vh;
+}
+.inline-block {
+  display: inline-block;
+}
+.text-center {
+  text-align: center;
+}
+.mt-20 {
+  margin-top: 20px;
+}

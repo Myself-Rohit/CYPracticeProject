@@ -1,0 +1,53 @@
+.flex {
+  display: flex;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.col {
+  flex-direction: column;
+}
+.gap-10 {
+  gap: 20px;
+}
+
+.shadow {
+  box-shadow: 3px 3px 7px rgb(182, 181, 181);
+}
+.p-20 {
+  padding: 20px;
+}
+.p-5 {
+  padding: 7px;
+}
+.w-200 {
+  width: 200px;
+}
+.w-full {
+  width: 100%;
+}
+.h-150 {
+  height: 150px;
+}
+.m-0 {
+  margin: 0px;
+}
+.font-20 {
+  font-size: 20px;
+}
+.font-sm {
+  font-size: 12px;
+}
+
+.bold {
+  font-weight: 700;
+}
+.white {
+  color: white;
+}
+.bg-gray {
+  background: gray;
+}
+.border-none {
+  border: none;
+}

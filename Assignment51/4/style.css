@@ -1,0 +1,71 @@
+.flex {
+  display: flex;
+}
+.flex-col {
+  flex-direction: column;
+}
+.w-half {
+  width: 50vw;
+}
+.h-full {
+  height: 100vh;
+}
+.text-big {
+  font-size: 60px;
+}
+.text-small {
+  font-size: 12px;
+}
+.cover {
+  object-fit: cover;
+}
+.text-style {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.m-0 {
+  margin: 0;
+}
+.p-20 {
+  padding: 20px;
+}
+.px-20 {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.py-10 {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.blue {
+  color: blue;
+}
+.gray {
+  color: gray;
+}
+.white {
+  color: white;
+}
+.bg-gray {
+  background: rgb(240, 240, 241);
+}
+.bg-blue {
+  background: blue;
+}
+.bg-white {
+  background: white;
+}
+.border-none {
+  border: none;
+}
+.rounded {
+  border-radius: 5px;
+}
+.shadow-small {
+  box-shadow: 1px 1px 1px rgb(190, 190, 190);
+}
+.my-auto {
+  margin: auto 0;
+}
+.ml-2 {
+  margin-left: 2px;
+}
